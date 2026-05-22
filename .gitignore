@@ -1,0 +1,66 @@
+# Environment variables — NEVER commit this
+.env
+.env.*
+*.env
+!.env.example
+
+# Raw data (too large for GitHub)
+data/raw/
+data/processed/
+data/exports/
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Claude Code local settings (IDE-specific, not project content)
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp
+*.log
+*.tmp
+*.bak
+
+# Excel temp files
+~$*.xlsx
+
+# Generated reports (regeneratable — keep repo clean)
+reports/eda_charts/*.png
+reports/eda_charts/*.html
+reports/eda_charts/*.txt
+reports/ecommerce_report.xlsx
+reports/segment_insights.md
+
+# Exception: commit 3 business-storytelling EDA charts so the repo renders
+# meaningful visuals on GitHub without requiring a Postgres setup.
+!reports/eda_charts/cluster_profiles.png
+!reports/eda_charts/cohort_retention_heatmap.png
+!reports/eda_charts/clv_by_segment.png
+
+# Model artifacts (regeneratable)
+*.pkl
+*.joblib
+
+# Private working notes (never commit)
+docs/resume_bullets.md
+docs/resume_*.md
